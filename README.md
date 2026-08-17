@@ -34,12 +34,7 @@
   <a href="https://www.typescriptlang.org/">
     <img src="https://img.shields.io/github/languages/top/aayushbharti/ai-saas-landing-starter?&logoColor=%23007ACC&label=TypeScript" alt="Top Language">
   </a>
-  <a href="https://github.com/aayushbharti/ai-saas-landing-starter/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/aayushbharti/ai-saas-landing-starter?style=flat&color=orange&label=Contributors" alt="Contributors">
-  </a>
-  <a href="https://github.com/aayushbharti/ai-saas-landing-starter/commits/main">
-    <img src="https://img.shields.io/github/commit-activity/t/aayushbharti/ai-saas-landing-starter?style=flat&logo=github" alt="Commits">
-  </a>
+
   <a href="https://github.com/aayushbharti/ai-saas-landing-starter/pulls">
     <img src="https://img.shields.io/github/issues-pr/aayushbharti/ai-saas-landing-starter?color=brightgreen&label=PRs" alt="Pull Requests">
   </a>
@@ -65,7 +60,6 @@
 - [Screenshots](#-screenshots)
 - [Technologies Used](#-technologies-used)
 - [Getting Started](#-getting-started)
-- [Contributing](#-contributing)
 - [Acknowledgements](#-acknowledgements)
 - [Follow Me](#-follow-me)
 - [Deployment](#-deployment)
@@ -132,9 +126,6 @@ reference or inspiration for future modern applications or websites in general.
 4. Start the development server with `pnpm dev`.
 <!-- 5. Visit **[http://localhost:3000](http://localhost:3000)** in your browser to see it live 🚀. -->
 
-## 🔧 Contributing
-
-[![contributors](https://contrib.rocks/image?repo=aayushbharti/ai-saas-landing-starter)](https://github.com/aayushbharti/ai-saas-landing-starter/graphs/contributors)
 
 Contributions are what make the open source community such an amazing place to
 learn, inspire, and create. Any contributions you make are **greatly
@@ -161,44 +152,13 @@ project and made it possible:
 - [Vercel](https://vercel.com/)
 - [React Just Parallax](https://www.npmjs.com/package/react-just-parallax)
 
-<!-- ## :coffee: Buy Me a Coffee
-
-[<img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" width="200" />](https://www.buymeacoffee.com/aayushbharti "Buy me a Coffee") -->
-
-## 🚀 Follow Me
-
-<!-- [![Telegram](https://img.shields.io/badge/Telegram-@aayushbharti-2CA5E0?style=social&logo=telegram&logoColor=000000)](https://t.me/aayushbharti) -->
-[![Follow Me](https://img.shields.io/github/followers/aayushbharti?style=social&label=Github&maxAge=2592000)](https://github.com/aayushbharti "Follow Me")
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aayushbharti-blue?style=flat&logo=linkedin&logoColor=b0c0c0&labelColor=363D44)](https://www.linkedin.com/in/iaayushbharti)
-[![Tweet about this project](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Ftwitter.com%2Fiaayushbharti)](https://twitter.com/intent/tweet?text=Check+out+this+amazing+app:&url=https%3A%2F%2Fgithub.com%2Faayushbharti%2Fai-saas-landing-starter "Tweet about this project")
-<!-- [![Twitter](https://img.shields.io/twitter/follow/iaayushbharti.svg?style=social)](https://twitter.com/intent/follow?screen_name=iaayushbharti) -->
-<!-- [![Instagram](https://img.shields.io/badge/Instagram-aayushbharti-grey?style=flat&logo=instagram&logoColor=b0c0c0&labelColor=8134af)](https://www.instagram.com/aayushbharti) -->
-
-
-## 📃 Deployment
-
-| Method                     | Description                              | Action                                                                                                                                                                           |
-| :------------------------- | :--------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **🔧 Manual Build**        | Create an optimized production build.    | `pnpm build`                                                                                                                                                         |
-| **▲ Vercel (Recommended)** | Deploy instantly on the Vercel platform. | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Faayushbharti%2Fai-saas-landing-starter)                |
-| **🌐 Netlify**             | Deploy easily on Netlify.                | [![Deploy with Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/aayushbharti/ai-saas-landing-starter) |
-
-For more details, check the [Next.js deployment docs](https://nextjs.org/docs/deployment).
-
 
 ## ⭐ Give A Star
 
 You can also give this repository a star to show more people and they can use this repository.
 
-## 🌟 Star History
+Thank you!
 
-<a href="https://star-history.com/#aayushbharti/ai-saas-landing-starter&Timeline">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=aayushbharti/ai-saas-landing-starter&type=Timeline&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=aayushbharti/ai-saas-landing-starter&type=Timeline" />
-  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=aayushbharti/ai-saas-landing-starter&type=Timeline" />
-</picture>
-</a>
 
 <br />
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
