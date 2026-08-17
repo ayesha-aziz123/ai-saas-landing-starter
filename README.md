@@ -88,7 +88,3 @@ project and made it possible:
 You can also give this repository a star to show more people and they can use this repository.
 
 Thank you!
-
-
-<br />
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
